@@ -17,7 +17,7 @@ A Java console application that simulates a taxi booking service, built to pract
 
 ## How to Run
 1. Clone the repository:
-   git clone https://github.com/yourusername/taxi-booking-system.git
+   git clone https://github.com/sivaraj-149/taxi-booking-system.git
 2. Open the project in your IDE (IntelliJ / Eclipse / VS Code).
 3. Run the Main class.
 
